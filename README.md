@@ -14,7 +14,6 @@ This project simulates a **three-phase rectifier** system using **Sine PWM (Puls
 │   └── PIL_251124/
 ├── SIL/                                    # Software-In-Loop simulation results
 │   └── SIL/
-├── .gitignore                              # Git ignore rules for MATLAB/Simulink
 └── README.md                               # This file
 ```
 
